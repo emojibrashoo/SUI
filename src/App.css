@@ -1,0 +1,94 @@
+.container {
+  max-width: 680px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-family: Inter, system-ui, sans-serif;
+  background: #ffffff;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  margin-top: 6px;
+  color: #4b5563;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 14px;
+}
+
+input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.target {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: #374151;
+  word-break: break-all;
+}
+
+button {
+  margin-top: 14px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #111827;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.actions {
+  margin-top: 8px;
+  display: grid;
+  gap: 8px;
+}
+
+.actions button {
+  margin-top: 0;
+}
+
+.success {
+  margin-top: 14px;
+  color: #065f46;
+  word-break: break-all;
+}
+
+.info {
+  margin-top: 14px;
+  color: #1d4ed8;
+  word-break: break-all;
+}
+
+.error {
+  margin-top: 14px;
+  color: #b91c1c;
+  word-break: break-all;
+}
